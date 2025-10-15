@@ -1,0 +1,1 @@
+winget import -i F:\my-apps.json --ignore-versions --accept-package-agreements --accept-source-agreements
